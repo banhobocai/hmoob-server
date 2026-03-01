@@ -1,0 +1,26 @@
+{
+  "server_info": {
+    "name": "Hmoob Server VIP",
+    "status": "Online",
+    "language": "Hmoob",
+    "welcome": "Nyob zoo! Koj twb tuaj txog hauv sảnh chờ VIP."
+  },
+  "auth": {
+    "resetGuest": true,
+    "allowLogin": true
+  },
+  "players": [
+    {
+      "id": 1,
+      "username": "Hmoob_Pro",
+      "gold": 999999999,
+      "diamond": 999999999,
+      "items": "FULL_UNLOCKED"
+    }
+  ],
+  "inventory": [
+    { "id": "ak_zaj", "name": "AK Zaj Liab", "level": 7 },
+    { "id": "mp40_nab", "name": "MP40 Nab Liab", "level": 7 }
+  ]
+}
+
